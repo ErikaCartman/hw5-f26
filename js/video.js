@@ -15,6 +15,7 @@ function updateVolume(){
 
 document.querySelector("#play").addEventListener("click", function(){
 	console.log("Play Video")
+	updateVolume();
 	video.play()
 });
 
